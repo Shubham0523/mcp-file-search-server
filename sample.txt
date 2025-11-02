@@ -1,0 +1,7 @@
+echo "Hello World
+This is a test file for MCP server
+Node.js is awesome for building servers
+MCP servers are cool and powerful
+Testing keyword search functionality
+JavaScript and TypeScript are great
+Final line with test keyword" >
